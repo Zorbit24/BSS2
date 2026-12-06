@@ -1,0 +1,9 @@
+{
+  "name": "astrafront",
+  "version": "1.0.0",
+  "description": "AstraFront - Game Strategi Multiplayer Berbasis Teks (Tanpa P2W, Tanpa Rank)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
